@@ -1,128 +1,128 @@
 # 🌟 GitHub 热门项目 - 网络安全
 
-> 自动生成时间: 2026-06-01 13:09:52
+> 自动生成时间: 2026-12-11 14:29:18
 > 最小 Star 数: 500
 > 更新周期: 每天
 
 ## 📊 热门项目列表
 
-### 1. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
+### 1. [morluto/rea](https://github.com/morluto/rea)
 
-⭐ **84,307** stars | 🍴 9,836 forks | 💻 Python
+⭐ **496,345** stars | 🍴 119,396 forks | 💻 TypeScript
+
+📝 **描述**: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+
+🏷️ **标签**: agent-skills, ai, android, claude-code, cli
+
+📅 **最后更新**: 2026-12-11
+
+---
+
+### 2. [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)
+
+⭐ **122,383** stars | 🍴 13,875 forks | 💻 Python
 
 📝 **描述**: Hunt down social media accounts by username across social networks
 
 🏷️ **标签**: cli, cti, cybersecurity, forensics, hacktoberfest
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-11
 
 ---
 
-### 2. [caddyserver/caddy](https://github.com/caddyserver/caddy)
+### 3. [Developer-Y/cs-video-courses](https://github.com/Developer-Y/cs-video-courses)
 
-⭐ **72,887** stars | 🍴 4,763 forks | 💻 Go
+⭐ **85,160** stars | 🍴 11,673 forks | 💻 None
 
-📝 **描述**: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
+📝 **描述**: List of Computer Science courses with video lectures.
 
-🏷️ **标签**: acme, automatic-https, caddy, caddyfile, go
+🏷️ **标签**: algorithms, bioinformatics, computational-biology, computational-physics, computer-architecture
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-11
 
 ---
 
-### 3. [WerWolv/ImHex](https://github.com/WerWolv/ImHex)
+### 4. [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings)
 
-⭐ **53,734** stars | 🍴 2,393 forks | 💻 C++
+⭐ **83,405** stars | 🍴 17,658 forks | 💻 Python
+
+📝 **描述**: A list of useful payloads and bypass for Web Application Security and Pentest/CTF
+
+🏷️ **标签**: bounty, bugbounty, bypass, cheatsheet, enumeration
+
+📅 **最后更新**: 2026-12-11
+
+---
+
+### 5. [usestrix/strix](https://github.com/usestrix/strix)
+
+⭐ **80,013** stars | 🍴 9,358 forks | 💻 Python
+
+📝 **描述**: Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+
+🏷️ **标签**: agents, ai-hacking, ai-penetration-testing, ai-pentesting, ai-security
+
+📅 **最后更新**: 2026-12-11
+
+---
+
+### 6. [WerWolv/ImHex](https://github.com/WerWolv/ImHex)
+
+⭐ **56,278** stars | 🍴 2,665 forks | 💻 C++
 
 📝 **描述**: 🔍 A Hex Editor for Reverse Engineers, Programmers and people who value their retinas when working at 3 AM.
 
 🏷️ **标签**: analyzer, binary-analysis, c-plus-plus, cpp, cybersecurity
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-11
 
 ---
 
-### 4. [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg)
+### 7. [x64dbg/x64dbg](https://github.com/x64dbg/x64dbg)
 
-⭐ **48,542** stars | 🍴 2,751 forks | 💻 C++
+⭐ **50,543** stars | 🍴 2,994 forks | 💻 C++
 
 📝 **描述**: An open-source user mode debugger for Windows. Optimized for reverse engineering and malware analysis.
 
 🏷️ **标签**: binary-analysis, ctf, cybersecurity, debugger, debugging
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-11
 
 ---
 
-### 5. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)
+### 8. [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)
 
-⭐ **44,052** stars | 🍴 5,092 forks | 💻 TypeScript
-
-📝 **描述**: Shannon Lite is an autonomous, white-box AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.
-
-🏷️ **标签**: penetration-testing, pentesting, security-audit, security-automation, security-tools
-
-📅 **最后更新**: 2026-06-01
-
----
-
-### 6. [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy)
-
-⭐ **43,743** stars | 🍴 4,568 forks | 💻 Python
+⭐ **47,536** stars | 🍴 5,085 forks | 💻 Python
 
 📝 **描述**: An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
 
 🏷️ **标签**: debugging, http, http2, man-in-the-middle, mitmproxy
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-11
 
 ---
 
-### 7. [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
+### 9. [GyulyVGC/sniffnet](https://github.com/GyulyVGC/sniffnet)
 
-⭐ **37,852** stars | 🍴 1,538 forks | 💻 Rust
+⭐ **43,810** stars | 🍴 2,055 forks | 💻 Rust
 
-📝 **描述**: Comfortably monitor your Internet traffic 🕵️‍♂️
+📝 **描述**: Comfortably monitor your network traffic 🕵️‍♂️
 
-🏷️ **标签**: application, gui, iced, linux, macos
+🏷️ **标签**: app, application, cybersecurity, gui, iced
 
-📅 **最后更新**: 2026-06-01
-
----
-
-### 8. [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
-
-⭐ **35,262** stars | 🍴 404 forks | 💻 Go
-
-📝 **描述**: Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
-
-🏷️ **标签**: containers, devsecops, docker, go, golang
-
-📅 **最后更新**: 2026-06-01
-
----
-
-### 9. [OWASP/CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries)
-
-⭐ **32,139** stars | 🍴 4,470 forks | 💻 Python
-
-📝 **描述**: The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
-
-🏷️ **标签**: application-security, appsec, best-practices, cheatsheets, code
-
-📅 **最后更新**: 2026-05-31
+📅 **最后更新**: 2026-12-11
 
 ---
 
 ### 10. [soxoj/maigret](https://github.com/soxoj/maigret)
 
-⭐ **31,161** stars | 🍴 2,229 forks | 💻 Python
+⭐ **41,815** stars | 🍴 3,426 forks | 💻 Python
 
-📝 **描述**: 🕵️‍♂️ Collect a dossier on a person by username from 3000+ sites
+📝 **描述**: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
 
 🏷️ **标签**: cli, cybersecurity, identification, information-gathering, infosec
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-11
 
 ---
 
@@ -152,7 +152,7 @@
 
 ## 📖 更新日志
 
-- 2026-06-01: 自动更新 10 个项目
+- 2026-12-11: 自动更新 10 个项目
 
 ---
 
