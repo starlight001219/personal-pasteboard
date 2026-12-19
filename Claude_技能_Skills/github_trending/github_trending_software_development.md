@@ -1,6 +1,6 @@
 # 🌟 GitHub 热门项目 - 软件开发
 
-> 自动生成时间: 2026-06-01 13:09:45
+> 自动生成时间: 2026-12-19 04:38:53
 > 最小 Star 数: 500
 > 更新周期: 每天
 
@@ -8,121 +8,121 @@
 
 ### 1. [public-apis/public-apis](https://github.com/public-apis/public-apis)
 
-⭐ **438,274** stars | 🍴 48,032 forks | 💻 Python
+⭐ **505,421** stars | 🍴 57,467 forks | 💻 Python
 
 📝 **描述**: A collective list of free APIs
 
 🏷️ **标签**: api, apis, dataset, development, free
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
 
 ---
 
 ### 2. [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)
 
-⭐ **389,317** stars | 🍴 66,371 forks | 💻 Python
+⭐ **403,964** stars | 🍴 67,357 forks | 💻 Python
 
 📝 **描述**: :books: Freely available programming books
 
 🏷️ **标签**: books, education, hacktoberfest, list, resource
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
 
 ---
 
-### 3. [vinta/awesome-python](https://github.com/vinta/awesome-python)
+### 3. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
-⭐ **300,646** stars | 🍴 28,008 forks | 💻 Python
-
-📝 **描述**: An opinionated list of Python frameworks, libraries, tools, and resources
-
-🏷️ **标签**: awesome, collections, python, python-frameworks, python-libraries
-
-📅 **最后更新**: 2026-06-01
-
----
-
-### 4. [facebook/react](https://github.com/facebook/react)
-
-⭐ **245,363** stars | 🍴 51,143 forks | 💻 JavaScript
-
-📝 **描述**: The library for web and native user interfaces.
-
-🏷️ **标签**: declarative, frontend, javascript, library, react
-
-📅 **最后更新**: 2026-06-01
-
----
-
-### 5. [affaan-m/ECC](https://github.com/affaan-m/ECC)
-
-⭐ **200,918** stars | 🍴 30,826 forks | 💻 JavaScript
+⭐ **324,759** stars | 🍴 47,483 forks | 💻 JavaScript
 
 📝 **描述**: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 🏷️ **标签**: ai-agents, anthropic, claude, claude-code, developer-tools
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
 
 ---
 
-### 6. [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)
+### 4. [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)
 
-⭐ **196,024** stars | 🍴 31,064 forks | 💻 JavaScript
+⭐ **291,818** stars | 🍴 36,934 forks | 💻 Python
 
-📝 **描述**: 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
+📝 **描述**: Curated list of project-based tutorials
 
-🏷️ **标签**: algorithm, algorithms, computer-science, data-structures, interview
+🏷️ **标签**: beginner-project, cpp, golang, javascript, project
 
-📅 **最后更新**: 2026-06-01
-
----
-
-### 7. [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)
-
-⭐ **184,681** stars | 🍴 46,201 forks | 💻 Python
-
-📝 **描述**: AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
-
-🏷️ **标签**: agentic-ai, agents, ai, artificial-intelligence, autonomous-agents
-
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
 
 ---
 
-### 8. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### 5. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
-⭐ **174,964** stars | 🍴 29,768 forks | 💻 Python
+⭐ **274,326** stars | 🍴 62,680 forks | 💻 Python
 
 📝 **描述**: The agent that grows with you
 
 🏷️ **标签**: ai, ai-agent, ai-agents, anthropic, chatgpt
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
 
 ---
 
-### 9. [huggingface/transformers](https://github.com/huggingface/transformers)
+### 6. [react/react](https://github.com/react/react)
 
-⭐ **161,140** stars | 🍴 33,376 forks | 💻 Python
+⭐ **251,499** stars | 🍴 51,918 forks | 💻 JavaScript
 
-📝 **描述**: 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. 
+📝 **描述**: The library for web and native user interfaces.
 
-🏷️ **标签**: audio, deep-learning, deepseek, gemma, glm
+🏷️ **标签**: declarative, frontend, javascript, library, react
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
 
 ---
 
-### 10. [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)
+### 7. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
-⭐ **159,557** stars | 🍴 12,090 forks | 💻 Python
+⭐ **216,570** stars | 🍴 19,240 forks | 💻 Python
 
-📝 **描述**: :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
+📝 **描述**: A feature-rich command-line audio/video downloader
 
-🏷️ **标签**: awesome, github, hellogithub, python
+🏷️ **标签**: cli, downloader, python, sponsorblock, youtube-dl
 
-📅 **最后更新**: 2026-06-01
+📅 **最后更新**: 2026-12-19
+
+---
+
+### 8. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+
+⭐ **216,121** stars | 🍴 12,703 forks | 💻 JavaScript
+
+📝 **描述**: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+🏷️ **标签**: agent-skills, ai-agents, claude, claude-code, claude-code-plugin
+
+📅 **最后更新**: 2026-12-19
+
+---
+
+### 9. [anthropics/skills](https://github.com/anthropics/skills)
+
+⭐ **209,580** stars | 🍴 24,531 forks | 💻 Python
+
+📝 **描述**: Public repository for Agent Skills
+
+🏷️ **标签**: agent-skills
+
+📅 **最后更新**: 2026-12-19
+
+---
+
+### 10. [microsoft/markitdown](https://github.com/microsoft/markitdown)
+
+⭐ **202,666** stars | 🍴 15,565 forks | 💻 Python
+
+📝 **描述**: Python tool for converting files and office documents to Markdown.
+
+🏷️ **标签**: autogen, autogen-extension, langchain, markdown, microsoft-office
+
+📅 **最后更新**: 2026-12-19
 
 ---
 
@@ -152,7 +152,7 @@
 
 ## 📖 更新日志
 
-- 2026-06-01: 自动更新 10 个项目
+- 2026-12-19: 自动更新 10 个项目
 
 ---
 
